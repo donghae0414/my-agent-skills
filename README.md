@@ -6,6 +6,20 @@
 
 개인적으로 개발한 Agent Skills를 공유하기 위한 프로젝트입니다. 각 스킬은 특정 도메인에 특화된 워크플로우와 스크립트로 구성되어 있으며, Claude Code나 Codex 같은 AI 코딩 에이전트에 장착하여 사용할 수 있습니다.
 
+## 설치
+
+전체 스킬을 설치하려면:
+
+```bash
+npx skills add donghae0414/my-agent-skills
+```
+
+특정 스킬만 설치하려면:
+
+```bash
+npx skills add donghae0414/my-agent-skills --skill <skill-name>
+```
+
 ## 스킬 목록
 
 | 스킬 | 설명 |

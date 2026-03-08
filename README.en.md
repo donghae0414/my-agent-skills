@@ -6,6 +6,20 @@
 
 This project shares Agent Skills developed for personal use. Each skill bundles domain-specific workflows and scripts that can be used with AI coding agents such as Claude Code and Codex.
 
+## Installation
+
+To install all skills:
+
+```bash
+npx skills add donghae0414/my-agent-skills
+```
+
+To install a specific skill:
+
+```bash
+npx skills add donghae0414/my-agent-skills --skill <skill-name>
+```
+
 ## Skill List
 
 | Skill | Description |
